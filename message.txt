@@ -1,0 +1,3 @@
+Votre reservation est confirmee.
+
+
