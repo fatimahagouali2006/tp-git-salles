@@ -1,5 +1,2 @@
-# Application de reservation de salles
+Une réservation peut être annulée par son auteur ou par un gestionnaire.
 
-Ce petit projet sert a apprendre les commandes Git.
-
-Objectif : organiser la reservation des salles de la faculte.
